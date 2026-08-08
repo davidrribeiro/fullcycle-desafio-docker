@@ -8,19 +8,19 @@ Full Cycle Rocks!!
 
 ## Imagem no Docker Hub
 
-🔗 https://hub.docker.com/r/davidribeiro/fullcycle-rocks
+🔗 https://hub.docker.com/r/davidribeirodev/fullcycle-rocks
 
 ## Como rodar
 
 ```bash
-docker run davidribeiro/fullcycle-rocks
+docker run davidribeirodev/fullcycle-rocks
 ```
 
 ## Build local (opcional)
 
 ```bash
-docker build -t davidribeiro/fullcycle-rocks .
-docker run davidribeiro/fullcycle-rocks
+docker build -t davidribeirodev/fullcycle-rocks .
+docker run davidribeirodev/fullcycle-rocks
 ```
 
 ## Como o tamanho foi reduzido
